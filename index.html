@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pavan | Frontend Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+
+    <header id="home">
+        <h1>Pavan</h1>
+        <p>MCA Graduate | Frontend Developer</p>
+    </header>
+
+    <!-- ===== NAVIGATION ===== -->
+
+    <nav>
+    <ul id="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="themeToggle">🌙</button>
+
+</nav>
+
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="hero">
+            <h2>Hello, I'm Pavan 👋</h2>
+            <p>
+                I build clean, responsive, and user-friendly web interfaces.
+            </p>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am an MCA graduate with strong fundamentals in HTML, CSS,
+                JavaScript, and React. I am focused on building real-world
+                projects and preparing for frontend developer roles.
+            </p>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills-groups">
+
+        <!-- Frontend Skills -->
+        <div class="skill-group">
+            <h3>Frontend</h3>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>React</li>
+            </ul>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-group">
+            <h3>Tools</h3>
+            <ul>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>VS Code</li>
+            </ul>
+        </div>
+
+        <!-- Currently Learning -->
+        <div class="skill-group">
+            <h3>Currently Learning</h3>
+            <ul>
+                <li>Advanced React</li>
+                <li>Node.js</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="learning">
+    <h2>Currently Learning</h2>
+    <p>
+        I am actively improving my frontend skills by building real-world projects.
+        Currently, I am focusing on:
+    </p>
+    <ul class="learning-list">
+        <li>Advanced React (hooks, state management)</li>
+        <li>Building a full E-Commerce frontend</li>
+        <li>Improving UI/UX and responsive design</li>
+    </ul>
+</section>
+
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects-list">
+
+        <!-- Project 1 -->
+        <div class="project-card">
+            <h3>Portfolio & Resume Builder</h3>
+            <p>
+                A responsive personal portfolio website to showcase skills,
+                projects, and resume with contact form and LocalStorage support.
+            </p>
+            <p class="tech-stack">
+                <strong>Tech:</strong> HTML, CSS, JavaScript
+            </p>
+            <div class="project-links">
+                <a href="#" target="_blank">Live Demo</a>
+                <a href="#" target="_blank">GitHub</a>
+            </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+            <h3>E-Commerce Frontend</h3>
+            <p>
+                A frontend UI for an e-commerce application with product listing,
+                cart layout, and responsive design.
+            </p>
+            <p class="tech-stack">
+                <strong>Tech:</strong> React, CSS
+            </p>
+            <div class="project-links">
+                <a href="#" target="_blank">Live Demo</a>
+                <a href="#" target="_blank">GitHub</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+        <!-- Resume Section -->
+        <section id="resume">
+    <h2>Resume</h2>
+    <p>You can download my resume below:</p>
+    <button id="downloadResume">Download Resume</button>
+</section>
+
+
+        <!-- Contact Section -->
+        <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+    <p id="formStatus"></p>
+    <p id="lastMessageInfo"></p>
+<p id="messageCount"></p>
+
+</section>
+
+
+    </main>
+
+   <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>© 2026 Pavan. All rights reserved.</p>
+    </footer>
+    <script src="js/script.js"></script>
+
+
+</body>
+</html>
